@@ -1,6 +1,7 @@
 ## Name - VideoCutterLibrary for Android (V1.0)
-Author - Sagar kumar nayak
-Date - 16/8/2016
+**Author - Sagar kumar nayak**
+
+**Date - 16/8/2016**
 
 
 
@@ -11,7 +12,7 @@ This is a library that can be just integrated to your android application to giv
 ## How to Use
 
 * Importing the library to your android app-
-    1. if you are downloading this library project then add the k4 and lib modules as lib in your android application. and add these as compiling lib to your android application gradle.
+    1. if you are downloading this library project then add the `k4l` and `lib` modules as lib in your android application. and add these as compiling lib to your android application gradle.
     2. if you want to just add the dependency to your application. follow these steps:
 
        add this your project level gradle-
