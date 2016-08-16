@@ -61,7 +61,7 @@ This is a library that can be just integrated to your android application to giv
 
         .putExtra(Utils.MAX_DURATION,20)
 
-* In any step if any wrong input is passed the library will return null value. if you dont pass a operation type it will return null with log report. if you dont pass path where it is necessary it will return null. and you can easily read these error to know the fault.
+* In any step if any wrong input is passed the library will return null value. if you dont pass a operation type it will return null with log report. if you dont pass path where it is necessary it will return null. and you can easily read these error to know the fault. in version 1.2 new feature is added so that you can specifically know the type of the error that has happens and show the message to user accordingly.
 
 * Getting result in onActivityResult()
     1. you get result as `RESULT_OK` if the trimming operation is done correctly.
@@ -75,13 +75,32 @@ This is a library that can be just integrated to your android application to giv
                       if (resultCode == Activity.RESULT_OK) {
                           // the result is okay and you have a uri of the result;
                           data.getStringExtra(Utils.REPORT); // this is the uri;
+                          data.getIntExtra(Utils.REPORT_CODE);//this is the error code or success code to check for
+                                                              //specific report code if you want.
                       } else {
                           // if your application has failed to trim the video 
                           // at any point it will return result as cancelled.
                           // with a meaningful report.
                           data.getStringExtra(Utils.REPORT);  // this is the error report.
+                          data.getIntExtra(Utils.REPORT_CODE);//report code for checking specific error.
                  }
                }
             }
+
+* `REPORT_CODE` List
+
+          ERROR TYPE                                   CODE      REMARK
+          REPORT_CODE_SUCCESS                          100       when the result is okay.
+          REPORT_CODE_FILE_PATH_NOT_VALID              101       when a file path is passed but 
+                                                                 this is not valid for a video.
+          REPORT_CODE_NO_FILE_PATH_FOUND               102       if no file path is passed to the library
+                                                                 when it is required.
+          REPORT_CODE_INVALID_OPERATION_TYPE           103       if operation type that is passed is not valid
+                                                                 or no operation type is passed.
+          REPORT_CODE_DIALOG_CANCELLED                 104       option dialog is cancelled.
+          REPORT_CODE_OUTPUT_FILE_CAN_NOT_BE_READ      105       the saved recorded video cant be read.
+          REPORT_CODE_INAPPROPRIATE_SELECTION          106       wrong type of file is chosen for trimming.
+          REPORT_CODE_TRIMMING_CANCELLED               107       cancel button is pressed at trimming.
+          REPORT_CODE_ERROR_DURING_TRIMMING_VIDEO      108       error during trimming the video.
 
 Credits - video cutter library ([k4l video trimmer](https://github.com/knowledge4life/k4l-video-trimmer))
