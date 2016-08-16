@@ -1,1 +1,3 @@
-Welcome to the VideoCutter wiki!
+This is a library that can be just integrated to your android application to give it a functionality of a video cutter. you can either record a video or choose a video from the gallery of the android device. after that you can trim the video by this library. you will get the uri of the video at the end, and you can do whatever you like with the trimmed video. as simple as that.
+
+Please see the [documentation](https://github.com/sagarnayak/VideoCutter/wiki/Video-Cutter-Library-,-Android) page for full details.
