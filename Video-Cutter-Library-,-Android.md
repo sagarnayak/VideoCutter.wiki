@@ -1,6 +1,6 @@
 ## Name - VideoCutterLibrary for Android (V1.0)
-## Author - Sagar kumar nayak
-## Date - 16/8/2016
+Author - Sagar kumar nayak
+Date - 16/8/2016
 
 
 
