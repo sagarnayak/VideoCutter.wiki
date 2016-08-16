@@ -27,7 +27,7 @@ This is a library that can be just integrated to your android application to giv
         add this to your application level gradle-
 
             dependencies {
-	        compile 'com.github.sagarnayak:VideoCutter:1.0'
+	        compile 'com.github.sagarnayak:VideoCutter:1.1'
             }
 
 * when you want to trim a video in your android application you have three options:
